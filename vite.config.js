@@ -3,5 +3,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/LuminoReads/", // ⚠️ repo name
+  base: "/luminoRead/", // ⚠️ repo name
 });
